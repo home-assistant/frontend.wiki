@@ -14,4 +14,5 @@ To contribute a demo, you will need to collect the following information and sen
  - Your lovelace config. If you use YAML mode, include the YAML. If you use storage mode, go to the raw config editor and copy paste the YAML.
  - Your Home Assistant states. [Video on how to dump your states](https://youtu.be/p2CX5c3knwg). To protect your privacy, remove personal information or ask @balloob to do this.
  - Any images or assets that are used by your config. If you don't want to share the actual image, please explain how the image looks, so we can [find an alternative](https://unsplash.com/).
+ - Any themes used by your config
  - Limit the usage of custom cards. Although custom cards are awesome, it might end up confusing users that are thinking about using Home Assistant.
