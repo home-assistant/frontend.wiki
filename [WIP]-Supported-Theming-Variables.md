@@ -1,4 +1,7 @@
 **Note: this is still a draft**
+You can find some resources here:
+https://github.com/SilvrrGIT/Home-Assistant-Themes/blob/master/themes/default_ha.yaml
+https://community.home-assistant.io/t/the-most-used-variables-in-home-assistants-source-code/226727
 ```css
 {
       /* text */
