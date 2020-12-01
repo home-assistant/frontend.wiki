@@ -1,6 +1,6 @@
 **Note: this is still a draft**
 You can find the main source for variables and defaults here:
-* [ha-style.ts] (https://github.com/home-assistant/frontend/blob/master/src/resources/ha-style.ts)
+* [ha-style.ts](https://github.com/home-assistant/frontend/blob/master/src/resources/ha-style.ts)
 * [style.ts](https://github.com/home-assistant/frontend/blob/master/src/resources/styles.ts)
 * [ha-card.ts](https://github.com/home-assistant/frontend/blob/master/src/components/ha-card.ts)
 
