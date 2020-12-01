@@ -6,7 +6,7 @@ You can find the main source for variables and defaults here:
 * [ha-card.ts](https://github.com/home-assistant/frontend/blob/master/src/components/ha-card.ts)
 
 And other resources here:
-* Recent changes: https://www.home-assistant.io/lovelace/changelog/
+* Recent changes: https://www.home-assistant.io/lovelace/changelog/ (search for theming)
 * https://github.com/SilvrrGIT/Home-Assistant-Themes/blob/master/themes/default_ha.yaml
 * https://community.home-assistant.io/t/the-most-used-variables-in-home-assistants-source-code/226727
 
