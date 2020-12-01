@@ -1,7 +1,30 @@
 **Note: this is still a draft**
-You can find some resources here:
-https://github.com/SilvrrGIT/Home-Assistant-Themes/blob/master/themes/default_ha.yaml
-https://community.home-assistant.io/t/the-most-used-variables-in-home-assistants-source-code/226727
+You can find the main source for variables and defaults here:
+* [ha-style.ts] (https://github.com/home-assistant/frontend/blob/master/src/resources/ha-style.ts)
+* [style.ts](https://github.com/home-assistant/frontend/blob/master/src/resources/styles.ts)
+* [ha-card.ts](https://github.com/home-assistant/frontend/blob/master/src/components/ha-card.ts)
+
+And other resources here:
+* https://github.com/SilvrrGIT/Home-Assistant-Themes/blob/master/themes/default_ha.yaml
+* https://community.home-assistant.io/t/the-most-used-variables-in-home-assistants-source-code/226727
+
+Note that many theme variables will inherit "correct" values from other variables.  Here's an example of something approaching a minimum list of variables required for a basic theme:
+
+```css
+darkorange: # by Bram and SeanPM5
+  primary-color:        "#ff9800"
+  light-primary-color:  "#ffc947"
+  dark-primary-color:   "#c66900"
+  text-primary-color:   "#ffffff"
+  primary-text-color:   "#ffffff"
+  secondary-text-color: "#ff9800"
+  primary-background-color:   "#37464f"
+  card-background-color:      "#263137"
+  secondary-background-color: "#263137"
+```
+
+(incomplete) list of variables:
+
 ```css
 {
       /* text */
@@ -26,6 +49,7 @@ https://community.home-assistant.io/t/the-most-used-variables-in-home-assistants
       --card-background-color: #ffffff;
       --primary-background-color: #fafafa;
       --secondary-background-color: #e5e5e5; /* the background of the main `dashboard` */
+      --code-editor-background-color: var(--card-background-color);
 
       /* sidebar menu */
       --sidebar-text-color: var(--primary-text-color);
@@ -34,6 +58,7 @@ https://community.home-assistant.io/t/the-most-used-variables-in-home-assistants
       --sidebar-selected-text-color: var(--primary-text-color);
       --sidebar-selected-background-color: rgba(30,30,30,0.1);
       --sidebar-selected-icon-color: var(--primary-color);
+      --scrollbar-thumb-color:    >>>TBD<<<    ;  /* tab for scrolling when sidebar has lots of entries */
 
       /* controls */
       --toggle-button-color: var(--primary-color);
@@ -54,5 +79,14 @@ https://community.home-assistant.io/t/the-most-used-variables-in-home-assistants
       --label-badge-green: #0DA035;
       --label-badge-yellow: #f4b400;
       --label-badge-grey: var(--paper-grey-500);
+
+      /* header */
+      --app-header-text-color: var(--text-primary-color);
+      --app-header-background-color: var(--primary-color);	      
+      
+      /* "Reload theme" message (aka toast) at bottom of page */
+      /* Note: In the past, "paper-" variables have been replaced with non-paper, so these might change in the future */
+      --paper-toast-color: >>>TBD<<<          ;
+      --paper-toast-background-color: >>>TBD<<<    ;
 }
 ```
