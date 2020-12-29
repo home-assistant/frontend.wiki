@@ -13,7 +13,7 @@ And other resources here:
 
 Note that many theme variables will inherit "correct" values from other variables.  Here's an example of something approaching a minimum list of variables required for a basic theme:
 
-```css
+```yaml
 darkorange: # by Bram and SeanPM5
   primary-color:        "#ff9800"
   light-primary-color:  "#ffc947"
