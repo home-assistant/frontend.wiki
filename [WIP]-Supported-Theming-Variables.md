@@ -85,11 +85,24 @@ darkorange: # by Bram and SeanPM5
 
       /* header */
       --app-header-text-color: var(--text-primary-color);
-      --app-header-background-color: var(--primary-color);	      
+      --app-header-edit-text-color: black;
+      --app-header-background-color: var(--primary-color);	 
+      --app-header-edit-background-color: #CCC;
       
       /* "Reload theme" message (aka toast) at bottom of page */
       /* Note: In the past, "paper-" variables have been replaced with non-paper, so these might change in the future */
       --paper-toast-color: >>>TBD<<<          ;
       --paper-toast-background-color: >>>TBD<<<    ;
+      
+      /* Card layout */
+      --masonry-view-card-margin: 4px 4px 8px;
+      --stack-card-margin: 10px; /* Default if you haven't set them individually */
+      --horizontal-stack-card-margin: 0 4px;
+      --vertical-stack-card-margin: 4px 0;
+      
+      /* Card display */
+      --ha-card-border-radius: 2px;
+      --ha-card-border-color: var(--primary-color);
+      --ha-card-border-width: 2px;
 }
 ```
