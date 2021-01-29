@@ -96,6 +96,7 @@ darkorange: # by Bram and SeanPM5
       
       /* Card layout */
       --masonry-view-card-margin: 4px 4px 8px;
+      --grid-card-gap: 8px; /* Gap just means margin */
       --stack-card-margin: 10px; /* Default if you haven't set them individually */
       --horizontal-stack-card-margin: 0 4px;
       --vertical-stack-card-margin: 4px 0;
