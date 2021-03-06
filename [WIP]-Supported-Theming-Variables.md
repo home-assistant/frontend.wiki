@@ -91,8 +91,8 @@ darkorange: # by Bram and SeanPM5
       
       /* "Reload theme" message (aka toast) at bottom of page */
       /* Note: In the past, "paper-" variables have been replaced with non-paper, so these might change in the future */
-      --paper-toast-color: >>>TBD<<<          ;
-      --paper-toast-background-color: >>>TBD<<<    ;
+      --paper-toast-color: #f1f1f1;
+      --paper-toast-background-color: #323232;
       
       /* Card layout */
       --masonry-view-card-margin: 4px 4px 8px;
@@ -105,5 +105,12 @@ darkorange: # by Bram and SeanPM5
       --ha-card-border-radius: 2px;
       --ha-card-border-color: var(--primary-color);
       --ha-card-border-width: 2px;
+
+      /* Picture card specific */
+      --ha-picture-card-background-color: rgba(0, 0, 0, 0.3);  /* Defaults to semi-transparent background behind text */
+      --ha-picture-card-text-color: white;
+      --ha-picture-icon-button-on-color: white;
+      --ha-picture-icon-button-color: #a9a9a9;
+
 }
 ```
