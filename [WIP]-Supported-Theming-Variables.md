@@ -114,17 +114,25 @@ darkorange: # by Bram and SeanPM5
 
       /* Template and YAML code editors */
       --code-editor-background-color: var(--card-background-color);
-      --code-mirror-comment: #777; 
-      --code-mirror-keyword: #6262FF;
-      --code-mirror-number: #ca7841;
-      --code-mirror-string: #07a;
-      --code-mirror-tag:
-      --code-mirror-variable:
-      --codemirror-property: #905;
-      --codemirror-operator: #cda869;
-      --codemirror-atom: #F90;
-      --codemirror-meta: var(--primary-text-color);
-
+      --codemirror-atom: #F78C6C;
+      --codemirror-attribute: #C792EA;
+      --codemirror-comment: #545454; 
+      --codemirror-keyword: #C792EA;
+      --codemirror-meta: #FFCB6B;   /* or --primary-text-color? */
+      --codemirror-number: #FF5370;
+      --codemirror-operator: #89DDFF;
+      --codemirror-property: #C792EA;
+      --codemirror-qualifier: #DECB6B;
+      --codemirror-string: #C3E88D;
+      /* (possibly) less common code editor variables: */
+      --codemirror-builtin: #FFCB6B;
+      --codemirror-def: #82AAFF; 
+      --codemirror-string-2: #f07178;
+      --codemirror-tag: #FF5370;
+      --codemirror-type: #DECB6B;
+      --codemirror-variable: #f07178;
+      --codemirror-variable-2: #EEFFFF;
+      --codemirror-variable-3: #DECB6B;
 
 }
 ```
