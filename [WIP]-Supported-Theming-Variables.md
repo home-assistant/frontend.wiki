@@ -106,11 +106,25 @@ darkorange: # by Bram and SeanPM5
       --ha-card-border-color: var(--primary-color);
       --ha-card-border-width: 2px;
 
-      /* Picture card specific */
+      /* Picture card specific (in addition to card variables above */
       --ha-picture-card-background-color: rgba(0, 0, 0, 0.3);  /* Defaults to semi-transparent background behind text */
       --ha-picture-card-text-color: white;
       --ha-picture-icon-button-on-color: white;
       --ha-picture-icon-button-color: #a9a9a9;
+
+      /* Template and YAML code editors */
+      --code-editor-background-color: var(--card-background-color);
+      --code-mirror-comment: #777; 
+      --code-mirror-keyword: #6262FF;
+      --code-mirror-number: #ca7841;
+      --code-mirror-string: #07a;
+      --code-mirror-tag:
+      --code-mirror-variable:
+      --codemirror-property: #905;
+      --codemirror-operator: #cda869;
+      --codemirror-atom: #F90;
+      --codemirror-meta: var(--primary-text-color);
+
 
 }
 ```
