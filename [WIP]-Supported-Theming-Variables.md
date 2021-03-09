@@ -64,11 +64,12 @@ darkorange: # by Bram and SeanPM5
       --scrollbar-thumb-color:    >>>TBD<<<    ;  /* tab for scrolling when sidebar has lots of entries */
 
       /* controls */
-      --toggle-button-color: var(--primary-color);
       --toggle-button-unchecked-color: var(--accent-color);
+      --toggle-button-color: var(--primary-color);
+      --slider-bar-color: var(--disabled-text-color);
       --slider-color: var(--primary-color);
       --slider-secondary-color: var(--light-primary-color);
-      --slider-bar-color: var(--disabled-text-color);
+
 
       /* badges  */
       --ha-label-badge-title-font-size: .9em;
@@ -96,7 +97,7 @@ darkorange: # by Bram and SeanPM5
       
       /* Card layout */
       --masonry-view-card-margin: 4px 4px 8px;
-      --grid-card-gap: 8px; /* Gap just means margin */
+      --grid-card-gap: 8px;      /* Gap just means margin */
       --stack-card-margin: 10px; /* Default if you haven't set them individually */
       --horizontal-stack-card-margin: 0 4px;
       --vertical-stack-card-margin: 4px 0;
@@ -105,6 +106,7 @@ darkorange: # by Bram and SeanPM5
       --ha-card-border-radius: 2px;
       --ha-card-border-color: var(--primary-color);
       --ha-card-border-width: 2px;
+      --section-header-text-color: var(--primary-text-color);  /* If a card has sub-sections, this is the header color for those */
 
       /* Picture card specific (in addition to card variables above */
       --ha-picture-card-background-color: rgba(0, 0, 0, 0.3);  /* Defaults to semi-transparent background behind text */
