@@ -70,6 +70,9 @@ darkorange: # by Bram and SeanPM5
       --slider-color: var(--primary-color);
       --slider-secondary-color: var(--light-primary-color);
 
+      --paper-progress-height: 4px;
+      --paper-progress-container-color: rgba(200, 200, 200, 0.5);
+      --paper-progress-active-color
 
       /* badges  */
       --ha-label-badge-title-font-size: .9em;
