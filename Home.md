@@ -1,1 +1,1 @@
-Welcome to the home-assistant-polymer wiki!
+Welcome to the Home Assistant Frontend wiki!
